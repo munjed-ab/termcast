@@ -1,7 +1,7 @@
 # termcast
 
 Record your terminal session and share it as a single portable HTML file.  
-No server, no account — just a file you can open in any browser.
+No server, no account, just a file you can open in any browser.
 
 Useful for documentation, tutorials, code walkthroughs, and bug reports.
 
