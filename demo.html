@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>demo</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/asciinema-player@3/dist/bundle/asciinema-player.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    height: 100%;
+    background: #0d0d0d;
+    font-family: monospace;
+    display: flex;
+    flex-direction: column;
+  }
+  #header {
+    padding: 10px 16px;
+    color: #a6e3a1;
+    font-size: 0.85em;
+    letter-spacing: 0.05em;
+    flex-shrink: 0;
+  }
+  #player {
+    flex: 1;
+    min-height: 0;
+  }
+  .ap-player {
+    height: 100% !important;
+  }
+  #footer {
+    padding: 8px 16px;
+    color: #45475a;
+    font-size: 0.75em;
+    flex-shrink: 0;
+  }
+</style>
+</head>
+<body>
+<div id="header">demo</div>
+<div id="player"></div>
+<div id="footer">recorded 2024-04-25 02:06</div>
+<script src="https://cdn.jsdelivr.net/npm/asciinema-player@3/dist/bundle/asciinema-player.min.js"></script>
+<script>
+AsciinemaPlayer.create(
+  'data:text/plain;base64,eyJ2ZXJzaW9uIjogMiwgIndpZHRoIjogMTIwLCAiaGVpZ2h0IjogMzAsICJ0aW1lc3RhbXAiOiAxNzE0MDAwMDAwLCAidGl0bGUiOiAidGVybWNhc3QgZGVtbyIsICJlbnYiOiB7IlRFUk0iOiAieHRlcm0tMjU2Y29sb3IifSwgIndob2FtaSI6ICJkZW1vIn0KWzAuNSwibyIsIlx1MDAxYlsxOzMybWRlbW9cdTAwMWJbMG06XHUwMDFiWzE7MzRtflx1MDAxYlswbSQgIl0KWzEuMSwibyIsImxzIC1saCJdClsxLjgsIm8iLCJcclxuIl0KWzEuOSwibyIsInRvdGFsIDI0S1xyXG4tcnd4ci14ci14IDEgZGVtbyBkZW1vIDcuMksgQXByIDI1IDEwOjAwIFx1MDAxYlsxOzMybW1haW4ucHlcdTAwMWJbMG1cclxuLXJ3LXItLXItLSAxIGRlbW8gZGVtbyAxLjFLIEFwciAyNSAxMDowMCBSRUFETUUubWRcclxuIl0KWzIuNSwibyIsIlx1MDAxYlsxOzMybWRlbW9cdTAwMWJbMG06XHUwMDFiWzE7MzRtflx1MDAxYlswbSQgIl0KWzMuMCwibyIsImVjaG8gXCJoZWxsbyBmcm9tIHRlcm1jYXN0XCIiXQpbMy42LCJvIiwiXHJcbmhlbGxvIGZyb20gdGVybWNhc3RcclxuIl0KWzMuNywibyIsIlx1MDAxYlsxOzMybWRlbW9cdTAwMWJbMG06XHUwMDFiWzE7MzRtflx1MDAxYlswbSQgIl0KWzQuMiwibyIsInB5dGhvbjMgLS12ZXJzaW9uIl0KWzQuOCwibyIsIlxyXG5QeXRob24gMy4xMi4zXHJcbiJdCls0LjksIm8iLCJcdTAwMWJbMTszMm1kZW1vXHUwMDFiWzBtOlx1MDAxYlsxOzM0bX5cdTAwMWJbMG0kICJdCls1LjUsIm8iLCJmb3IgaSBpbiAxIDIgMzsgZG8gZWNobyBcInN0ZXAgJGlcIjsgc2xlZXAgMC4zOyBkb25lIl0KWzYuMCwibyIsIlxyXG5zdGVwIDFcclxuIl0KWzYuMywibyIsInN0ZXAgMlxyXG4iXQpbNi42LCJvIiwic3RlcCAzXHJcbiJdCls2LjcsIm8iLCJcdTAwMWJbMTszMm1kZW1vXHUwMDFiWzBtOlx1MDAxYlsxOzM0bX5cdTAwMWJbMG0kICJdCls3LjIsIm8iLCJleGl0Il0KWzcuOCwibyIsIlxyXG4iXQo=',
+  document.getElementById('player'),
+  {
+    theme: 'monokai',
+    idleTimeLimit: 2,
+    poster: 'npt:0:01',
+    fit: 'both',
+  }
+);
+</script>
+</body>
+</html>
